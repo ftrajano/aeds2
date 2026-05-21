@@ -1,2 +1,2 @@
-# aeds2
+# AEDS2
 Repositório da Disciplina de Algoritmos e Estruturas de Dados 2
